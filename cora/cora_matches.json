@@ -1,29 +1,21 @@
 {
-  "fetched_at_egypt": "2026-12-07 04:01:34",
+  "fetched_at_egypt": "2026-12-07 14:00:57",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
-      "الدوري الألماني",
       "الدوري الإسباني",
-      "الدوري الإنجليزي الممتاز",
       "الدوري الإيطالي",
-      "الدوري الفرنسي",
       "الدوري المصري الممتاز",
       "دوري أبطال أوروبا",
+      "دوري روشن السعودي",
       "كأس الاتحاد الإنجليزي",
+      "كأس العالم للناشئين",
       "كأس القارات للأندية انتركونتيننتال"
     ],
     "hidden_club_competitions": [
-      "البطولة الاحترافية إنوي القسم الثاني",
       "الدوري  التركي الدرجة الأولى",
       "الدوري الأذربيجاني",
-      "الدوري الأرميني",
-      "الدوري الأسترالي",
-      "الدوري الألماني الدرجة الثالثة",
-      "الدوري الألماني الدرجة الثانية",
       "الدوري الألماني الدرجة الخامسة",
-      "الدوري الألماني الدرجة الرابعة",
-      "الدوري الأمريكي",
       "الدوري الأندونيسي",
       "الدوري الأوزباكستاني",
       "الدوري الأوكراني الممتاز",
@@ -31,7 +23,7 @@
       "الدوري الإسباني الدرجة الثانية",
       "الدوري الإسباني الدرجة الرابعة",
       "الدوري الإسباني للسيدات",
-      "الدوري الإكوادوري",
+      "الدوري الإسكتلندي الممتاز",
       "الدوري الإنجليزي الدرجة الأولى",
       "الدوري الإنجليزي الدرجة الخامسة",
       "الدوري الإنجليزي الدرجة الرابعة",
@@ -40,95 +32,59 @@
       "الدوري الإيطالي الدرجة الثالثة",
       "الدوري الإيطالي الدرجة الثانية",
       "الدوري الإيطالي الدرجة الرابعة",
-      "الدوري البرتغالي الدرجة الثالثة",
       "الدوري البرتغالي الدرجة الثانية",
       "الدوري البرتغالي الممتاز",
-      "الدوري البلجيكي الدرجة الثانية",
       "الدوري البلغاري",
       "الدوري البلغاري الدرجة الثانية",
       "الدوري البولندي الدرجة الأولى",
       "الدوري البولندي الممتاز",
-      "الدوري البولندي الممتاز الدرجة الثانية",
       "الدوري البوليفي",
       "الدوري التايلندي",
       "الدوري التركي الممتاز",
-      "الدوري التنزاني الممتاز",
       "الدوري الدنماركي",
       "الدوري الدنماركي للسيدات",
       "الدوري الروماني",
       "الدوري الروماني الدرجة الأولى",
-      "الدوري السلوفاكي",
-      "الدوري السلوفيني",
-      "الدوري السويدي الممتاز - ملحق الصعود والهبوط",
       "الدوري الصربي",
-      "الدوري الغاني الممتاز",
+      "الدوري الفرنسي الدرجة الثانية",
       "الدوري الفيتنامي",
       "الدوري القبرصي",
       "الدوري الكرواتي",
-      "الدوري الكوري الجنوبي",
       "الدوري الكوري الجنوبي - ملحق الصعود والهبوط",
       "الدوري الكولومبي",
       "الدوري الكولومبي الدرجة الثانية",
-      "الدوري الكويتي الممتاز",
       "الدوري الليبي الممتاز",
-      "الدوري المجري",
       "الدوري المغربي الممتاز",
-      "الدوري المكسيكي الممتاز",
       "الدوري المكسيكي للسيدات",
-      "الدوري النرويجي الممتاز",
-      "الدوري النرويجي الممتاز - ملحق الصعود والهبوط",
       "الدوري النمساوي الدرجة الثانية",
-      "الدوري النمساوي الممتاز",
       "الدوري النيجيري للمحترفين",
       "الدوري الهندوراسي",
       "الدوري الهندي للمحترفين",
-      "الدوري الهولندي",
       "الدوري الهولندي الدرجة الثانية",
       "الدوري الوطني التايواني",
       "الدوري الويلزي الممتاز",
       "الدوري الياباني الدرجة الأولى",
-      "الدوري الياباني الدرجة الثالثة",
-      "الدوري الياباني الدرجة الثانية",
-      "الدوري الياباني الممتاز",
       "الرابطة التونسية المحترفة الأولى",
-      "الرابطة الجزائرية المحترفة الأولى",
       "دوري أبطال آسيا 2",
       "دوري أبطال آسيا النخبة",
       "دوري أبطال أوروبا للشباب",
-      "دوري أبطال إفريقيا",
-      "دوري أوروجواي الممتاز",
       "دوري أيرلندا الشمالية الممتاز",
-      "دوري البوسنة والهرسك",
-      "دوري التحدي السويسري - الدرجة الثانية",
-      "دوري الدرجة الأولى الأرجنتيني",
-      "دوري الدرجة الأولى الدنماركي",
-      "دوري الدرجة الثالثة الأرجنتيني",
-      "دوري الدرجة الثانية الأرجنتيني",
+      "دوري الدرجة الأولى السعودي للمحترفين",
       "دوري السوبر الألباني",
-      "دوري السوبر السويسري",
-      "دوري السوبر الماليزي",
       "دوري السوبر الهندي",
       "دوري السوبر اليوناني",
       "دوري السوبر اليوناني الدرجة الثانية",
-      "دوري المحترفين الإيراني",
       "دوري بيرو الدرجة الثانية",
       "دوري بيرو الممتاز",
-      "دوري تشيلي",
-      "دوري تشيلي الدرجة الثانية",
-      "دوري جمهورية التشيك",
       "دوري جنوب إفريقيا الممتاز",
       "دوري جواتيمالا",
+      "دوري جوّي للنخبة تحت 21",
+      "دوري كوستاريكا",
       "دوري لوكسومبورج الوطني",
       "دوري مقدونيا الشمالية",
       "دوري مونتينيجرو",
-      "كأس أمريكا الوسطى (كونكاكاف)",
       "كأس الاتحاد البولندي",
-      "كأس البرازيل",
-      "كأس الصين",
-      "كأس الكونفيدرالية الإفريقية",
       "كأس اليابان",
-      "كأس باراجواي",
-      "كأس بلجيكا",
       "كأس جورجيا",
       "كأس دوري كرة القدم الإنجليزية",
       "كأس قبرص",
@@ -137,530 +93,532 @@
     ]
   },
   "daily_matches_count": {
-    "2026-12-06": 20,
+    "2026-12-07": 9,
     "2026-12-08": 13,
     "2026-12-09": 14
   },
-  "matches_count": 47,
+  "matches_count": 36,
   "matches": [
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:00:00",
-      "last_updated_at": "2026-12-06 17:53:06",
-      "competition": "الدوري الإنجليزي الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "إيفرتون",
-        "code_name": "إيفرتون",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KpdwLlfU5HTu0Xg7fXxof.png"
-      },
-      "team_b": {
-        "name": "فولهام",
-        "code_name": "فولهام",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/LX9q9cnrBN2TnIu8byLFT.png"
-      },
-      "score": {
-        "team_a": 2,
-        "team_b": 2
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "هيل ديكينسون"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:00:00",
-      "last_updated_at": "2026-12-06 17:58:27",
-      "competition": "الدوري الإنجليزي الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "نيوكاسل يونايتد",
-        "code_name": "نيوكاسل",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/1iD-fvEOrJtrHuYnqjZ2y.png"
-      },
-      "team_b": {
-        "name": "سندرلاند",
-        "code_name": "سندرلاند",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/hRMDFkwiIhvjfGNfMkNk_.png"
-      },
-      "score": {
-        "team_a": 0,
-        "team_b": 1
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "سانت جيمس بارك"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 18:30:00",
-      "last_updated_at": "2026-12-06 20:21:13",
-      "competition": "الدوري الإنجليزي الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "توتنهام هوتسبير",
-        "code_name": "توتنهام",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KmdeSyXZ0p1BvszXZCBzu.png"
-      },
-      "team_b": {
-        "name": "آرسنال",
-        "code_name": "آرسنال",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/W1-BFEctS5BlEkf0u_ld3.png"
-      },
-      "score": {
-        "team_a": 1,
-        "team_b": 1
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "ملعب توتنهام هوتسبير"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 15:00:00",
-      "last_updated_at": "2026-12-06 16:52:21",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 22:00:00",
+      "last_updated_at": "2026-12-06 13:07:14",
       "competition": "الدوري الإسباني",
       "round": null,
       "team_a": {
-        "name": "أوساسونا",
-        "code_name": "أوساسونا",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/NqdsiG8yecUZjhG0HtEWx.png"
+        "name": "إشبيلية",
+        "code_name": "إشبيلية",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/crn6HYOO9QzfqMRAUuGIF.png"
       },
       "team_b": {
-        "name": "إلتشي",
-        "code_name": "إلتشي",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/At7wHXEtvayILK0zMoHM7.png"
+        "name": "مالاجا",
+        "code_name": "مالاجا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/N9ip4ws6bBGlRkUQc-Vvr.png"
       },
       "score": {
-        "team_a": 2,
-        "team_b": 0
+        "team_a": null,
+        "team_b": null
       },
-      "tv_audio": [],
-      "tv_channels": [],
+      "tv_audio": [
+        {
+          "name": "beIN Sports Mena 4",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/vSKlM172dkwkGI1vhqxw-.png"
+        },
+        {
+          "name": "beIN SPORTS CONNECT",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/6v1yDdHQLskySqNZ0tU4y.png"
+        }
+      ],
+      "tv_channels": [
+        {
+          "name": "TOD TV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/3wgLZhks6UOCpHmoDJ8qi.png"
+        },
+        {
+          "name": "SuperSport 2 Digitalb",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/LDFUKFuv8YcKE6XmDuunO.jpg"
+        },
+        {
+          "name": "Supersport Laliga",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/2OGvuy7GyZwE48VXbw-f8.jpg"
+        },
+        {
+          "name": "Max Sport 4",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/GiETklw7Qo1JNdm4hNyq2.png"
+        },
+        {
+          "name": "M+ LaLiga 2",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/A09ZzIXA1Uzg5LZMoljjM.png"
+        },
+        {
+          "name": "DAZN Spain",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/0LPgFogeILbzgeUT9qnPj.png"
+        },
+        {
+          "name": "DAZN France",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/3IdUnYjEQO8zWyE9Sr-To.png"
+        },
+        {
+          "name": "FanCode",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/p5MKI_QKP2fxOwbFbQJhM.jpg"
+        },
+        {
+          "name": "DStv Now",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/ZTDLZidGBqqvNWIRhBATq.jpg"
+        },
+        {
+          "name": "Disney+ Premium",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/W1jJ7Vc55JkxMGdk4KB2i.jpg"
+        }
+      ],
       "venue": {
-        "name": "آل سادار"
+        "name": "رامون سانشيز بثخوان"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 17:15:00",
-      "last_updated_at": "2026-12-06 19:12:35",
-      "competition": "الدوري الإسباني",
-      "round": null,
-      "team_a": {
-        "name": "أتلتيك بيلباو",
-        "code_name": "أتلتيك بيلباو",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/7h4N4ZU17VQqx1GNJwuvF.png"
-      },
-      "team_b": {
-        "name": "ريال مدريد",
-        "code_name": "ريال مدريد",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/VOlkxOIoXAXF_11lYJ_Ve.png"
-      },
-      "score": {
-        "team_a": 1,
-        "team_b": 1
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "سان ماميس"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 19:30:00",
-      "last_updated_at": "2026-12-06 21:24:53",
-      "competition": "الدوري الإسباني",
-      "round": null,
-      "team_a": {
-        "name": "خيتافي",
-        "code_name": "خيتافي",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/xsRs2Zwslz_cx1dUGc-En.png"
-      },
-      "team_b": {
-        "name": "فالنسيا",
-        "code_name": "فالنسيا",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/GBjhrfqF1SgdL1HLfI-7z.png"
-      },
-      "score": {
-        "team_a": 0,
-        "team_b": 3
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "كوليسيوم"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 22:00:00",
-      "last_updated_at": "2026-12-07 00:03:09",
-      "competition": "الدوري الإسباني",
-      "round": null,
-      "team_a": {
-        "name": "أتلتيكو مدريد",
-        "code_name": "أتلتيكو مدريد",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/xWY4as7vKsiitaDE-lmIe.png"
-      },
-      "team_b": {
-        "name": "ريال بيتيس",
-        "code_name": "بيتيس",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/gezsEknLaMwmk3X3Zcc76.png"
-      },
-      "score": {
-        "team_a": 5,
-        "team_b": 6
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "طيران الرياض ميتروبوليتانو"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:30:00",
-      "last_updated_at": "2026-12-06 18:23:44",
-      "competition": "الدوري الألماني",
-      "round": null,
-      "team_a": {
-        "name": "شالكه 04",
-        "code_name": "شالكه",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/MJmLo-A0RXtnjZxKJWml6.png"
-      },
-      "team_b": {
-        "name": "بوروسيا دورتموند",
-        "code_name": "دورتموند",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/EmDXkZ5B61SrXUUTUPV3X.png"
-      },
-      "score": {
-        "team_a": 0,
-        "team_b": 1
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "فيلتينز أرينا"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 18:30:00",
-      "last_updated_at": "2026-12-06 20:26:07",
-      "competition": "الدوري الألماني",
-      "round": null,
-      "team_a": {
-        "name": "إيلفيرسبيرج",
-        "code_name": "إلفيرسبيرج",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/iLZSMG8Oc30AomkBDV7fp.png"
-      },
-      "team_b": {
-        "name": "شتوتجارت",
-        "code_name": "شتوتجارت",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/wISHHM98darM05uz5rA-K.png"
-      },
-      "score": {
-        "team_a": 5,
-        "team_b": 2
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "Ursapharm-Arena"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 13:30:00",
-      "last_updated_at": "2026-12-06 15:23:01",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 19:30:00",
+      "last_updated_at": "2026-12-06 12:16:21",
       "competition": "الدوري الإيطالي",
       "round": null,
       "team_a": {
-        "name": "جنوى",
-        "code_name": "جنوى",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/yIbz25l-fwQ0NWKqBReam.png"
+        "name": "فينيسيا",
+        "code_name": "فينيزيا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/_HFoWwEpcDH8C3E5QnZNN.png"
       },
       "team_b": {
-        "name": "تورينو",
-        "code_name": "تورينو",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/XIDF_vywpIBsnMCyYmnLJ.png"
+        "name": "ساسولو",
+        "code_name": "ساسوولو",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/4btO5zas2N3AH8Y_DRG6b.png"
       },
       "score": {
-        "team_a": 2,
-        "team_b": 2
+        "team_a": null,
+        "team_b": null
       },
-      "tv_audio": [],
-      "tv_channels": [],
+      "tv_audio": [
+        {
+          "name": "stc tv",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/_qsCvlpAMJ1wUsDWP6coH.png"
+        }
+      ],
+      "tv_channels": [
+        {
+          "name": "starzplay",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/gGKOgFCA7gkaqRZLmUGOz.jpg"
+        },
+        {
+          "name": "شاشا",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exqaLs9Ay50yFBqNSA__h.png"
+        },
+        {
+          "name": "Tring Sport 1 HD",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/Yfvpsm4g2d_1ZbGWR_WV0.jpg"
+        },
+        {
+          "name": "Max Sport 3",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/GmVgTrpyKusqjy6uQTNKu.png"
+        },
+        {
+          "name": "الرابعة الرياضية",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/etHTBgdQ4H9BoYmeTe6e4.jpg"
+        },
+        {
+          "name": "DAZN Spain",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/0LPgFogeILbzgeUT9qnPj.png"
+        },
+        {
+          "name": "DAZN France",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/3IdUnYjEQO8zWyE9Sr-To.png"
+        },
+        {
+          "name": "Disney+ Premium",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/W1jJ7Vc55JkxMGdk4KB2i.jpg"
+        },
+        {
+          "name": "Migu",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/ul8r9tnafpgAOCU4jB438.png"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        }
+      ],
       "venue": {
-        "name": "لويجي فيراريس"
+        "name": "بيير لويجي بينزو"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:00:00",
-      "last_updated_at": "2026-12-06 17:54:57",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 21:45:00",
+      "last_updated_at": "2026-12-06 12:21:21",
       "competition": "الدوري الإيطالي",
       "round": null,
       "team_a": {
-        "name": "لاتسيو",
-        "code_name": "لاتسيو",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/xcc8juLCbw-DaA7wqr_ug.png"
+        "name": "فيورنتينا",
+        "code_name": "فيورنتينا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/t1NUqOfCHjrNAW4ME5SEF.png"
       },
       "team_b": {
-        "name": "أتالانتا",
-        "code_name": "أتالانتا",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/4CGpPM0rgwp2T8GaN-lbX.png"
+        "name": "كالياري",
+        "code_name": "كالياري",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/AwqELsa7jywgE3abOYRfL.png"
       },
       "score": {
-        "team_a": 2,
-        "team_b": 2
+        "team_a": null,
+        "team_b": null
       },
-      "tv_audio": [],
-      "tv_channels": [],
+      "tv_audio": [
+        {
+          "name": "stc tv",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/_qsCvlpAMJ1wUsDWP6coH.png"
+        }
+      ],
+      "tv_channels": [
+        {
+          "name": "starzplay",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/gGKOgFCA7gkaqRZLmUGOz.jpg"
+        },
+        {
+          "name": "شاشا",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exqaLs9Ay50yFBqNSA__h.png"
+        },
+        {
+          "name": "Tring Sport 1 HD",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/Yfvpsm4g2d_1ZbGWR_WV0.jpg"
+        },
+        {
+          "name": "Max Sport 3",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/GmVgTrpyKusqjy6uQTNKu.png"
+        },
+        {
+          "name": "الرابعة الرياضية",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/etHTBgdQ4H9BoYmeTe6e4.jpg"
+        },
+        {
+          "name": "DAZN Spain",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/0LPgFogeILbzgeUT9qnPj.png"
+        },
+        {
+          "name": "DAZN France",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/3IdUnYjEQO8zWyE9Sr-To.png"
+        },
+        {
+          "name": "Disney+ Premium",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/W1jJ7Vc55JkxMGdk4KB2i.jpg"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        }
+      ],
       "venue": {
-        "name": "الأولمبيكو"
+        "name": "أرتيميو فرانتشي"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 19:00:00",
-      "last_updated_at": "2026-12-06 20:47:41",
-      "competition": "الدوري الإيطالي",
-      "round": null,
-      "team_a": {
-        "name": "يوفنتوس",
-        "code_name": "يوفنتوس",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/G0ZJNLeWxBVFsy39V4-XY.png"
-      },
-      "team_b": {
-        "name": "أودينيزي",
-        "code_name": "أودينيزي",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/55ilL8H7D1Fy1Y4nycklh.png"
-      },
-      "score": {
-        "team_a": 4,
-        "team_b": 0
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "أليانز ستاديوم"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 21:45:00",
-      "last_updated_at": "2026-12-06 23:38:38",
-      "competition": "الدوري الإيطالي",
-      "round": null,
-      "team_a": {
-        "name": "ميلان",
-        "code_name": "ميلان",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KxcpyOfGuTCkPqCgyf-Rr.png"
-      },
-      "team_b": {
-        "name": "بارما",
-        "code_name": "بارما",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/G_RUYD43lljirbAuQpDvc.png"
-      },
-      "score": {
-        "team_a": 1,
-        "team_b": 0
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "سان سيرو"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:00:00",
-      "last_updated_at": "2026-12-06 17:54:57",
-      "competition": "الدوري الفرنسي",
-      "round": null,
-      "team_a": {
-        "name": "تروا",
-        "code_name": "تروا",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/_7n9Tjo8dkDkg8JaGmMUF.png"
-      },
-      "team_b": {
-        "name": "ليون",
-        "code_name": "ليون",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/9QuhS30De-PnujU8oknsX.png"
-      },
-      "score": {
-        "team_a": 1,
-        "team_b": 2
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "Stade de l'Aube"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 18:15:00",
-      "last_updated_at": "2026-12-06 20:14:29",
-      "competition": "الدوري الفرنسي",
-      "round": null,
-      "team_a": {
-        "name": "رين",
-        "code_name": "رين",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/AqqrolqK0FEQK6xmR0GM1.png"
-      },
-      "team_b": {
-        "name": "بريست",
-        "code_name": "بريست",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lWIe19WyksP2CpUqUD0-K.png"
-      },
-      "score": {
-        "team_a": 4,
-        "team_b": 3
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "راوزهون"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 21:45:00",
-      "last_updated_at": "2026-12-06 23:42:25",
-      "competition": "الدوري الفرنسي",
-      "round": null,
-      "team_a": {
-        "name": "مارسيليا",
-        "code_name": "مارسيليا",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/3bZfQ2tOuqm4h6wnaFMvj.png"
-      },
-      "team_b": {
-        "name": "نيس",
-        "code_name": "نيس",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/29Qp98UEQtRCniX583-x2.png"
-      },
-      "score": {
-        "team_a": 1,
-        "team_b": 0
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "فيلودروم"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 14:15:00",
-      "last_updated_at": "2026-12-06 16:11:14",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 21:30:00",
+      "last_updated_at": "2026-11-18 09:04:01",
       "competition": "كأس الاتحاد الإنجليزي",
       "round": null,
       "team_a": {
-        "name": "ساليسبري",
-        "code_name": "SAL",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/y4UKHaYZSI-2wZrNy9SIh.png"
+        "name": "جويسيلي",
+        "code_name": "GUI",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ZbujYPL4zkPxK_mbKhOlH.png"
       },
       "team_b": {
-        "name": "بلاكبول",
-        "code_name": "BLA",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/VFEeKZN-a7Yn92WiRWfUC.png"
+        "name": "نوتنجهام كاونتي",
+        "code_name": "NOC",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/76w1o8nx12Mf_LasHPDur.png"
       },
       "score": {
-        "team_a": 0,
-        "team_b": 3
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "DAZN Italia",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/UqqLpjcUyFlsNktavowJXMtl3PTztP5BfUsdTHc5.png"
+        },
+        {
+          "name": "TNT Sports 1",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/rdtHihz1M-lr7tmcp-v7w.jpg"
+        },
+        {
+          "name": "arena sport 1",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/YaYyIeQCIZGSqeh6qGXItkPicCaYW6OBChCx0dYx.png"
+        },
+        {
+          "name": "TSN1",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/zs27zZxbepmJIG6bcnneg.jpg"
+        },
+        {
+          "name": "Voyo",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/CZsA-5fiSuiwRubHLGr4h.png"
+        },
+        {
+          "name": "DAZN Germany",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/52lQzE7_jLIHHBtF3IrEU.png"
+        },
+        {
+          "name": "Viaplay Sweden",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/MHaqBAZPFCNLmY3BLyCbk.jpg"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        },
+        {
+          "name": "HBO Max",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/j7bPUcSOvEHdvHkvrdZmC.jpg"
+        }
+      ],
       "venue": {
-        "name": "The Raymond McEnhill Stadium"
+        "name": "Nethermoor Park, Guiseley"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 16:30:00",
-      "last_updated_at": "2026-12-06 18:25:41",
-      "competition": "كأس الاتحاد الإنجليزي",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 15:00:00",
+      "last_updated_at": "2026-12-04 20:38:52",
+      "competition": "كأس العالم للناشئين",
       "round": null,
       "team_a": {
-        "name": "فلايد",
-        "code_name": "AFC",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/aaQUeJ08FekGcbboK11o7.png"
+        "name": "اليابان الناشئين",
+        "code_name": "اليابان",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/2ZtHnTerAckofatFa3Luo.png"
       },
       "team_b": {
-        "name": "لوتون تاون",
-        "code_name": "LUT",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/mNrZu_JChD8Xu2KYkONIV.png"
+        "name": "فرنسا الناشئين",
+        "code_name": "فرنسا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/KupdQD34u2BU5VI77F2jO.png"
       },
       "score": {
-        "team_a": 2,
-        "team_b": 4
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "Mill Farm"
-      }
+      "tv_channels": [
+        {
+          "name": "AL KASS One",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/nbtPQAsNj_PdA3B_ZGOmL.jpg"
+        },
+        {
+          "name": "Shoof",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/65SDvl2d8lfHwIHbg0_ir.png"
+        },
+        {
+          "name": "TV 360",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/z4cVAid7BylbAo2m5tOJK.jpg"
+        },
+        {
+          "name": "FPT PLAY",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/iRyGY_FkBMxVP1ZRlGo2p.png"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        },
+        {
+          "name": "vix",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/NEvzYpG_QNRABH11oPkQA.jpg"
+        },
+        {
+          "name": "Fox Soccer Plus",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/qMO2EMPSQTossmf5BGS8X.png"
+        }
+      ],
+      "venue": null
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 17:15:00",
-      "last_updated_at": "2026-12-06 19:54:30",
-      "competition": "كأس الاتحاد الإنجليزي",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 16:00:00",
+      "last_updated_at": "2026-12-04 20:38:03",
+      "competition": "كأس العالم للناشئين",
       "round": null,
       "team_a": {
-        "name": "كرو",
-        "code_name": "CRE",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/1IuxFYVk8L9nZAiA2gzaT.png"
+        "name": "إيطاليا الناشئين",
+        "code_name": "إيطاليا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lfWDcw28JF_52qQc7sbQu.png"
       },
       "team_b": {
-        "name": "بلايموث",
-        "code_name": "PLY",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/WzwaIV_KcV7ZU8F6ZIhmh.png"
+        "name": "البرازيل الناشئين",
+        "code_name": "البرازيل",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/V9UVNCIPIf_mW-qIuGEA2.png"
       },
       "score": {
-        "team_a": 3,
-        "team_b": 2
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "ألكزاندرا ستاديوم"
-      }
+      "tv_channels": [
+        {
+          "name": "AL KASS Three",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/AaRSnbsewudaEAUZ6u9_k.jpg"
+        },
+        {
+          "name": "RAI 1",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/_KnMjLStaWaTlq_-XSGxt.png"
+        },
+        {
+          "name": "Shoof",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/65SDvl2d8lfHwIHbg0_ir.png"
+        },
+        {
+          "name": "TV 360",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/z4cVAid7BylbAo2m5tOJK.jpg"
+        },
+        {
+          "name": "FPT PLAY",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/iRyGY_FkBMxVP1ZRlGo2p.png"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        },
+        {
+          "name": "RaiPlay",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/ylXPnKzjzDoVu0Z72nRSJ.jpg"
+        },
+        {
+          "name": "vix",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/NEvzYpG_QNRABH11oPkQA.jpg"
+        },
+        {
+          "name": "Fox Sports 2",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/HdDsD3y0JHz9cZ-9BdXLY.jpg"
+        }
+      ],
+      "venue": null
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-06 19:30:00",
-      "last_updated_at": "2026-12-06 22:02:08",
-      "competition": "كأس الاتحاد الإنجليزي",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 17:00:00",
+      "last_updated_at": "2026-12-04 20:38:52",
+      "competition": "كأس العالم للناشئين",
       "round": null,
       "team_a": {
-        "name": "بليموث باركواي",
-        "code_name": "PLY",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lPndn8zm7CnV_6na-Me9j.png"
+        "name": "مالي الناشئين",
+        "code_name": "مالي",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/PursISmaFZ_skoTZqsCbY.png"
       },
       "team_b": {
-        "name": "بارنيت",
-        "code_name": "BAR",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qvSC4fCW2af_WqgOnKd_w.png"
+        "name": "السنغال الناشئين",
+        "code_name": "السنغال",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/cdYNzTqR8mfl5RWOvoT1U.png"
       },
       "score": {
-        "team_a": 0,
-        "team_b": 1
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
+      "tv_channels": [
+        {
+          "name": "ALKASS Seven",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/IJhL24tcf_82VQkEOhvwt.jpg"
+        },
+        {
+          "name": "Shoof",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/65SDvl2d8lfHwIHbg0_ir.png"
+        },
+        {
+          "name": "TV 360",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/z4cVAid7BylbAo2m5tOJK.jpg"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        },
+        {
+          "name": "vix",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/NEvzYpG_QNRABH11oPkQA.jpg"
+        },
+        {
+          "name": "Fox Soccer Plus",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/qMO2EMPSQTossmf5BGS8X.png"
+        }
+      ],
+      "venue": null
+    },
+    {
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 18:00:00",
+      "last_updated_at": "2026-12-04 20:38:04",
+      "competition": "كأس العالم للناشئين",
+      "round": null,
+      "team_a": {
+        "name": "إسبانيا الناشئين",
+        "code_name": "إسبانيا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/dqO3eWPbhub1pZGsxebd7.png"
+      },
+      "team_b": {
+        "name": "الأرجنتين الناشئين",
+        "code_name": "الأرجنتين",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/XFtFZziuWVdCZCnUPq4ec.png"
+      },
+      "score": {
+        "team_a": null,
+        "team_b": null
+      },
+      "tv_audio": [],
+      "tv_channels": [
+        {
+          "name": "AL KASS One",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/nbtPQAsNj_PdA3B_ZGOmL.jpg"
+        },
+        {
+          "name": "Shoof",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/65SDvl2d8lfHwIHbg0_ir.png"
+        },
+        {
+          "name": "TV 360",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/z4cVAid7BylbAo2m5tOJK.jpg"
+        },
+        {
+          "name": "fuboTV",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/1G4yX5JkWmnwvjxaFx70n.png"
+        },
+        {
+          "name": "vix",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/NEvzYpG_QNRABH11oPkQA.jpg"
+        },
+        {
+          "name": "Fox Sports 2",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/HdDsD3y0JHz9cZ-9BdXLY.jpg"
+        }
+      ],
+      "venue": null
+    },
+    {
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-07 15:40:00",
+      "last_updated_at": "2026-10-19 07:26:30",
+      "competition": "دوري روشن السعودي",
+      "round": null,
+      "team_a": {
+        "name": "أبها",
+        "code_name": "أبها",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/IW-d1mwHRYakbeSmQauBv.png"
+      },
+      "team_b": {
+        "name": "الخلود",
+        "code_name": "الخلود",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/1hYBrYEqWZD9L-CKon6HF.png"
+      },
+      "score": {
+        "team_a": null,
+        "team_b": null
+      },
+      "tv_audio": [
+        {
+          "name": "Thmanyah",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/kPcfg6ikDQt-keOKX9Wbw.png"
+        }
+      ],
       "tv_channels": [],
       "venue": {
-        "name": "Bolitho Park"
+        "name": "مدينة الأمير سلطان بن عبدالعزيز الرياضية"
       }
     },
     {
