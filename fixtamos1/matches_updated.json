@@ -1,26 +1,47 @@
 [
     {
-        "time_status": "05:45 م",
+        "time_status": "05:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 4",
-                "commentator": "نوفل باشي",
+                "name": "ZOOM 2",
+                "commentator": "حفيظ دراجي، خالد الحدي",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "نوفل باشي",
+                "commentator": "حفيظ دراجي، خالد الحدي",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "نوفل باشي",
+                "commentator": "حفيظ دراجي، خالد الحدي",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "05:45 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 4",
+                "commentator": "علي محمد علي",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "علي محمد علي",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "علي محمد علي",
                 "logo": ""
             }
         ],
         "amos_channels": [
             {
-                "name": "PLUS 5",
+                "name": "LIVE 5",
                 "info": "Amos 4°W - 11259 V 30000",
                 "logo": ""
             }
@@ -31,17 +52,17 @@
         "arabic_channels": [
             {
                 "name": "ZOOM 5",
-                "commentator": "محمد مبروكي",
+                "commentator": "نوفل باشي",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "محمد مبروكي",
+                "commentator": "نوفل باشي",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "محمد مبروكي",
+                "commentator": "نوفل باشي",
                 "logo": ""
             }
         ],
@@ -52,17 +73,17 @@
         "arabic_channels": [
             {
                 "name": "ZOOM 1",
-                "commentator": "عامر الخوذيري",
+                "commentator": "عصام الشوالي",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "عامر الخوذيري",
+                "commentator": "عصام الشوالي",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "عامر الخوذيري",
+                "commentator": "عصام الشوالي",
                 "logo": ""
             }
         ],
@@ -78,18 +99,18 @@
         "time_status": "08:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 2",
-                "commentator": "أحمد البلوشي",
+                "name": "ZOOM 3",
+                "commentator": "حسن العيدروس",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "أحمد البلوشي",
+                "commentator": "حسن العيدروس",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "أحمد البلوشي",
+                "commentator": "حسن العيدروس",
                 "logo": ""
             }
         ],
@@ -105,18 +126,39 @@
         "time_status": "08:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 5",
-                "commentator": "غير متوفر",
+                "name": "ZOOM 4",
+                "commentator": "خليل البلوشي",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "غير متوفر",
+                "commentator": "خليل البلوشي",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "غير متوفر",
+                "commentator": "خليل البلوشي",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "08:00 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 5",
+                "commentator": "محمد بركات",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "محمد بركات",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "محمد بركات",
                 "logo": ""
             }
         ],
@@ -132,49 +174,7 @@
         "time_status": "08:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 4",
-                "commentator": "علي محمد علي",
-                "logo": ""
-            },
-            {
-                "name": "ZOOM CONNECT",
-                "commentator": "علي محمد علي",
-                "logo": ""
-            },
-            {
-                "name": "TOD",
-                "commentator": "علي محمد علي",
-                "logo": ""
-            }
-        ],
-        "amos_channels": []
-    },
-    {
-        "time_status": "08:00 م",
-        "arabic_channels": [
-            {
                 "name": "ZOOM 6",
-                "commentator": "علي سعيد الكعبي",
-                "logo": ""
-            },
-            {
-                "name": "ZOOM CONNECT",
-                "commentator": "علي سعيد الكعبي",
-                "logo": ""
-            },
-            {
-                "name": "TOD",
-                "commentator": "علي سعيد الكعبي",
-                "logo": ""
-            }
-        ],
-        "amos_channels": []
-    },
-    {
-        "time_status": "08:00 م",
-        "arabic_channels": [
-            {
-                "name": "ZOOM 8",
                 "commentator": "جواد بده",
                 "logo": ""
             },
@@ -196,6 +196,27 @@
         "arabic_channels": [
             {
                 "name": "ZOOM 7",
+                "commentator": "أحمد فؤاد",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "أحمد فؤاد",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "أحمد فؤاد",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "08:00 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 8",
                 "commentator": "أحمد عبده",
                 "logo": ""
             },
@@ -213,48 +234,63 @@
         "amos_channels": []
     },
     {
-        "time_status": "04:00 م",
+        "time_status": "07:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 3",
-                "commentator": "حسن العيدروس، خليل البلوشي",
+                "name": "ZOOM 9",
+                "commentator": "غير متوفر",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "حسن العيدروس، خليل البلوشي",
+                "commentator": "غير متوفر",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "حسن العيدروس، خليل البلوشي",
+                "commentator": "غير متوفر",
                 "logo": ""
             }
         ],
-        "amos_channels": [
-            {
-                "name": "SPORT 3",
-                "info": "Amos 4°W - 11259 V 30000",
-                "logo": ""
-            }
-        ]
+        "amos_channels": []
     },
     {
-        "time_status": "06:15 م",
+        "time_status": "01:45 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 3",
-                "commentator": "عصام الشوالي، أحمد الطيب",
+                "name": "ZOOM 4",
+                "commentator": "محمد مبروكي، أحمد المعمري",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "عصام الشوالي، أحمد الطيب",
+                "commentator": "محمد مبروكي، أحمد المعمري",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "عصام الشوالي، أحمد الطيب",
+                "commentator": "محمد مبروكي، أحمد المعمري",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "01:45 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 5",
+                "commentator": "عامر الخوذيري، يزن اللبابنة",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "عامر الخوذيري، يزن اللبابنة",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "عامر الخوذيري، يزن اللبابنة",
                 "logo": ""
             }
         ],
@@ -264,18 +300,18 @@
         "time_status": "04:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 1",
-                "commentator": "محمد نضال، بكر علوان",
+                "name": "ZOOM 7",
+                "commentator": "علي سعيد الكعبي، بكر علوان",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "محمد نضال، بكر علوان",
+                "commentator": "علي سعيد الكعبي، بكر علوان",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "محمد نضال، بكر علوان",
+                "commentator": "علي سعيد الكعبي، بكر علوان",
                 "logo": ""
             }
         ],
@@ -286,17 +322,59 @@
         "arabic_channels": [
             {
                 "name": "ZOOM 6",
-                "commentator": "عبد الله الغامدي، قاسم الشمري",
+                "commentator": "عبد الله الغامدي، منتصر الأزهري",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "عبد الله الغامدي، قاسم الشمري",
+                "commentator": "عبد الله الغامدي، منتصر الأزهري",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "عبد الله الغامدي، قاسم الشمري",
+                "commentator": "عبد الله الغامدي، منتصر الأزهري",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "04:00 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 8",
+                "commentator": "محمد نضال",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "محمد نضال",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "محمد نضال",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "04:00 م",
+        "arabic_channels": [
+            {
+                "name": "ZOOM 3",
+                "commentator": "أحمد البلوشي، خليل البلوشي",
+                "logo": ""
+            },
+            {
+                "name": "ZOOM CONNECT",
+                "commentator": "أحمد البلوشي، خليل البلوشي",
+                "logo": ""
+            },
+            {
+                "name": "TOD",
+                "commentator": "أحمد البلوشي، خليل البلوشي",
                 "logo": ""
             }
         ],
@@ -306,18 +384,18 @@
         "time_status": "08:00 م",
         "arabic_channels": [
             {
-                "name": "ZOOM 9",
-                "commentator": "أحمد فؤاد",
+                "name": "ZOOM Xtra 1",
+                "commentator": "أحمد سوكو",
                 "logo": ""
             },
             {
                 "name": "ZOOM CONNECT",
-                "commentator": "أحمد فؤاد",
+                "commentator": "أحمد سوكو",
                 "logo": ""
             },
             {
                 "name": "TOD",
-                "commentator": "أحمد فؤاد",
+                "commentator": "أحمد سوكو",
                 "logo": ""
             }
         ],
@@ -328,5 +406,31 @@
                 "logo": ""
             }
         ]
+    },
+    {
+        "time_status": "06:00 م",
+        "arabic_channels": [
+            {
+                "name": "ON Sport 1",
+                "commentator": "مؤمن حسن",
+                "logo": ""
+            }
+        ],
+        "amos_channels": []
+    },
+    {
+        "time_status": "08:00 م",
+        "arabic_channels": [],
+        "amos_channels": []
+    },
+    {
+        "time_status": "01:00 م",
+        "arabic_channels": [],
+        "amos_channels": []
+    },
+    {
+        "time_status": "01:00 م",
+        "arabic_channels": [],
+        "amos_channels": []
     }
 ]
