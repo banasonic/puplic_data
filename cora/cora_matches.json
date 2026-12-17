@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-17 12:28:09",
+  "fetched_at_egypt": "2026-12-17 18:53:30",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -1582,9 +1582,9 @@
       "venue": null
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-17 16:45:00",
-      "last_updated_at": "2026-11-10 11:26:11",
+      "last_updated_at": "2026-12-17 18:42:02",
       "competition": "دوري روشن السعودي",
       "round": null,
       "team_a": {
@@ -1598,24 +1598,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/h4um8LbVcB4zN_E2ern6K.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 2
       },
-      "tv_audio": [
-        {
-          "name": "Thmanyah",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/kPcfg6ikDQt-keOKX9Wbw.png"
-        }
-      ],
+      "tv_audio": [],
       "tv_channels": [],
       "venue": {
         "name": "استاد الأمير فيصل بن فهد بن عبدالعزيز"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-17 18:00:00",
-      "last_updated_at": "2026-12-15 09:46:49",
+      "last_updated_at": "2026-12-17 18:48:55",
       "competition": "دوري روشن السعودي",
       "round": null,
       "team_a": {
@@ -1629,8 +1624,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/IW-d1mwHRYakbeSmQauBv.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 0
       },
       "tv_audio": [
         {
