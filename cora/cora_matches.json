@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-21 14:47:03",
+  "fetched_at_egypt": "2026-12-21 23:34:11",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -30,7 +30,6 @@
       "الدوري الجابوني",
       "الدوري الجامايكي الممتاز",
       "الدوري الروماني",
-      "الدوري العماني عمانتل",
       "الدوري الفيتنامي",
       "الدوري القبرصي",
       "الدوري المغربي الممتاز",
@@ -53,7 +52,6 @@
       "دوري المحترفين الإيراني",
       "دوري بوركينا فاسو",
       "دوري جنوب إفريقيا الممتاز",
-      "دوري جوّي للنخبة تحت 21",
       "كأس اليابان",
       "كأس اليونان",
       "كأس تركيا",
@@ -68,9 +66,9 @@
   "matches_count": 11,
   "matches": [
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-21 22:00:00",
-      "last_updated_at": "2026-12-20 09:30:05",
+      "last_updated_at": "2026-12-21 23:33:38",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -84,8 +82,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/qgf3Tx9R3nphdWIS9SgyB.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 2
       },
       "tv_audio": [
         {
@@ -136,9 +134,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-21 22:00:00",
-      "last_updated_at": "2026-12-20 09:16:09",
+      "last_updated_at": "2026-12-21 23:28:55",
       "competition": "الدوري الإسباني",
       "round": null,
       "team_a": {
@@ -152,8 +150,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/gezsEknLaMwmk3X3Zcc76.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 2,
+        "team_b": 1
       },
       "tv_audio": [
         {
@@ -216,9 +214,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-21 16:45:00",
-      "last_updated_at": "2026-11-10 11:26:11",
+      "last_updated_at": "2026-12-21 18:38:10",
       "competition": "دوري روشن السعودي",
       "round": null,
       "team_a": {
@@ -232,24 +230,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/7B-B14BUExP3pp4zNnlrX.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 4
       },
-      "tv_audio": [
-        {
-          "name": "Thmanyah",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/kPcfg6ikDQt-keOKX9Wbw.png"
-        }
-      ],
+      "tv_audio": [],
       "tv_channels": [],
       "venue": {
         "name": "استاد الأمير فيصل بن فهد بن عبدالعزيز"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-21 19:00:00",
-      "last_updated_at": "2026-12-15 09:46:49",
+      "last_updated_at": "2026-12-21 20:58:35",
       "competition": "دوري روشن السعودي",
       "round": null,
       "team_a": {
@@ -263,15 +256,10 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/YjgZPpc-f4FWVq4YlWvJ0.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 4,
+        "team_b": 4
       },
-      "tv_audio": [
-        {
-          "name": "Thmanyah",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/kPcfg6ikDQt-keOKX9Wbw.png"
-        }
-      ],
+      "tv_audio": [],
       "tv_channels": [],
       "venue": {
         "name": "الإنماء"
