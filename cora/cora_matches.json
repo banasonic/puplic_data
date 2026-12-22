@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-22 19:29:05",
+  "fetched_at_egypt": "2026-12-23 00:24:06",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -9,16 +9,15 @@
       "الدوري الأذربيجاني",
       "الدوري الأردني للمحترفين",
       "الدوري الأندونيسي",
-      "الدوري الإسكتلندي الدرجة الأولى",
-      "الدوري الإسكتلندي الدرجة الثالثة",
-      "الدوري الإسكتلندي الدرجة الثانية",
       "الدوري الإنجليزي الدرجة الثانية",
       "الدوري الإنجليزي الدرجة السادسة",
       "الدوري الإيراني الدرجة الأولى",
+      "الدوري البحريني الممتاز",
       "الدوري البرتغالي الدرجة الثانية",
       "الدوري البرتغالي الممتاز",
       "الدوري التايلندي",
       "الدوري الجامايكي الممتاز",
+      "الدوري الغاني الممتاز",
       "الدوري الفيتنامي",
       "الدوري الليبي الممتاز",
       "الدوري المصري الدرجة الثانية",
@@ -28,28 +27,24 @@
       "الرابطة التونسية المحترفة الأولى",
       "الرابطة الجزائرية المحترفة الأولى",
       "السوبر الإيطالي",
-      "السوبر السعودي",
       "دوري أدنوك للمحترفين",
       "دوري السوبر الألباني",
-      "دوري السوبر الماليزي",
       "دوري السوبر الهندي",
-      "دوري السوبر اليوناني",
       "دوري المحترفين الإيراني",
       "دوري بوركينا فاسو",
       "دوري جنوب إفريقيا الممتاز",
+      "دوري جوّي للنخبة تحت 21",
       "دوري نجوم العراق",
-      "كأس اليابان",
-      "كأس اليونان",
       "كأس تركيا",
       "كأس دوري كرة القدم الإنجليزية"
     ]
   },
   "daily_matches_count": {
     "2026-12-22": 4,
-    "2026-12-23": 3,
-    "2026-12-24": 3
+    "2026-12-24": 3,
+    "2026-12-25": 0
   },
-  "matches_count": 10,
+  "matches_count": 7,
   "matches": [
     {
       "status": "RESULT",
@@ -104,9 +99,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-22 20:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
+      "last_updated_at": "2026-12-22 22:04:21",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -120,24 +115,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/y4bxDVoxKuvYwFTagcegm.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 1
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "استاد غزل المحلة"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-22 20:00:00",
-      "last_updated_at": "2026-12-08 15:57:23",
+      "last_updated_at": "2026-12-22 21:56:51",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -151,111 +141,13 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lpn0d_GGdMUzrit3mGhRX.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 2,
+        "team_b": 2
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Max",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد هيئة قناة السويس الجديد"
-      }
-    },
-    {
-      "status": "FIXTURE",
-      "start_date_egypt": "2026-12-23 17:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
-      "competition": "الدوري المصري الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "المصري",
-        "code_name": "المصري",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ISuy-eoshHOyLG5mU_Pgn.png"
-      },
-      "team_b": {
-        "name": "الجونة",
-        "code_name": "الجونة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fKhtCS6yK--zfnA9a-bz3.png"
-      },
-      "score": {
-        "team_a": null,
-        "team_b": null
-      },
-      "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Plus",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/2WIigj6BGnenxfPD1-XgA.png"
-        }
-      ],
-      "venue": {
-        "name": "ستاد القاهرة الدولي"
-      }
-    },
-    {
-      "status": "FIXTURE",
-      "start_date_egypt": "2026-12-23 20:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
-      "competition": "الدوري المصري الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "سموحة",
-        "code_name": "سموحة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OQ23C2z-h-NuAxg_XzwUb.png"
-      },
-      "team_b": {
-        "name": "بيراميدز",
-        "code_name": "بيراميدز",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/JTf73VVwEf8AlNOdmNtN5.png"
-      },
-      "score": {
-        "team_a": null,
-        "team_b": null
-      },
-      "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Max",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
-        }
-      ],
-      "venue": {
-        "name": "استاد الجيش ببرج العرب"
-      }
-    },
-    {
-      "status": "FIXTURE",
-      "start_date_egypt": "2026-12-23 20:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
-      "competition": "الدوري المصري الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "الزمالك",
-        "code_name": "الزمالك",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/l22L9qjeS-jOBuS_QnBv5.png"
-      },
-      "team_b": {
-        "name": "الجيش",
-        "code_name": "الجيش",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/64yLy__ORjqwK6u3IQL9t.png"
-      },
-      "score": {
-        "team_a": null,
-        "team_b": null
-      },
-      "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
-        }
-      ],
-      "venue": {
-        "name": "ستاد القاهرة الدولي"
       }
     },
     {
