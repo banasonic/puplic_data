@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-23 11:44:02",
+  "fetched_at_egypt": "2026-12-23 19:07:33",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -46,9 +46,9 @@
   "matches_count": 6,
   "matches": [
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-23 17:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
+      "last_updated_at": "2026-12-23 19:02:28",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -62,16 +62,11 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fKhtCS6yK--zfnA9a-bz3.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 5,
+        "team_b": 2
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Plus",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/2WIigj6BGnenxfPD1-XgA.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد القاهرة الدولي"
       }
