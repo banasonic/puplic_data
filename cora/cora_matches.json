@@ -1,20 +1,19 @@
 {
-  "fetched_at_egypt": "2026-12-23 04:52:00",
+  "fetched_at_egypt": "2026-12-23 11:44:02",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
       "الدوري المصري الممتاز"
     ],
     "hidden_club_competitions": [
-      "الدوري الأذربيجاني",
       "الدوري الأردني للمحترفين",
       "الدوري الأندونيسي",
-      "الدوري الإنجليزي الدرجة الثانية",
-      "الدوري الإنجليزي الدرجة السادسة",
+      "الدوري الإسكتلندي الدرجة الأولى",
+      "الدوري الإسكتلندي الدرجة الثالثة",
+      "الدوري الإسكتلندي الدرجة الثانية",
       "الدوري الإيراني الدرجة الأولى",
       "الدوري البحريني الممتاز",
       "الدوري البرتغالي الدرجة الثانية",
-      "الدوري البرتغالي الممتاز",
       "الدوري التايلندي",
       "الدوري الجامايكي الممتاز",
       "الدوري الغاني الممتاز",
@@ -22,132 +21,121 @@
       "الدوري الليبي الممتاز",
       "الدوري المصري الدرجة الثانية",
       "الدوري المغربي الممتاز",
-      "الدوري المكسيكي للسيدات",
-      "الدوري الويلزي الممتاز",
       "الرابطة التونسية المحترفة الأولى",
       "الرابطة الجزائرية المحترفة الأولى",
-      "السوبر الإيطالي",
+      "السوبر السعودي",
       "دوري أدنوك للمحترفين",
       "دوري السوبر الألباني",
-      "دوري السوبر الهندي",
+      "دوري السوبر الماليزي",
+      "دوري السوبر اليوناني",
       "دوري المحترفين الإيراني",
       "دوري بوركينا فاسو",
       "دوري جنوب إفريقيا الممتاز",
       "دوري جوّي للنخبة تحت 21",
       "دوري نجوم العراق",
-      "كأس تركيا",
-      "كأس دوري كرة القدم الإنجليزية"
+      "كأس اليابان",
+      "كأس اليونان",
+      "كأس تركيا"
     ]
   },
   "daily_matches_count": {
-    "2026-12-22": 4,
+    "2026-12-23": 3,
     "2026-12-24": 3,
     "2026-12-25": 0
   },
-  "matches_count": 7,
+  "matches_count": 6,
   "matches": [
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-22 17:00:00",
-      "last_updated_at": "2026-12-22 18:58:28",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-23 17:00:00",
+      "last_updated_at": "2026-08-07 07:26:37",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "أبو قير للأسمدة",
-        "code_name": "أبو قير",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/4CWO7Ep6t7495iXILAZci.png"
+        "name": "المصري",
+        "code_name": "المصري",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ISuy-eoshHOyLG5mU_Pgn.png"
       },
       "team_b": {
-        "name": "وادي دجلة",
-        "code_name": "وادي دجلة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OvlHLXMqBBQGmD9B0RCoT.png"
+        "name": "الجونة",
+        "code_name": "الجونة",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fKhtCS6yK--zfnA9a-bz3.png"
       },
       "score": {
-        "team_a": 0,
-        "team_b": 0
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport Plus",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/2WIigj6BGnenxfPD1-XgA.png"
+        }
+      ],
       "venue": {
-        "name": "استاد الإسكندرية"
+        "name": "ستاد القاهرة الدولي"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-22 17:00:00",
-      "last_updated_at": "2026-12-22 18:57:10",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-23 20:00:00",
+      "last_updated_at": "2026-08-07 07:26:37",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "بترول أسيوط",
-        "code_name": "بترول أسيوط",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/RWgUN1rq0ynQ0yf4c7Pno.png"
+        "name": "سموحة",
+        "code_name": "سموحة",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OQ23C2z-h-NuAxg_XzwUb.png"
       },
       "team_b": {
-        "name": "الشرقية إنبي",
-        "code_name": "الشرقية إنبي",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/5xPmFysmpvO-CKasFAT1y.png"
+        "name": "بيراميدز",
+        "code_name": "بيراميدز",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/JTf73VVwEf8AlNOdmNtN5.png"
       },
       "score": {
-        "team_a": 1,
-        "team_b": 2
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport Max",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
+        }
+      ],
       "venue": {
-        "name": "Asyut University Stadium"
+        "name": "استاد الجيش ببرج العرب"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-22 20:00:00",
-      "last_updated_at": "2026-12-22 22:04:21",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-23 20:00:00",
+      "last_updated_at": "2026-08-07 07:26:37",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "غزل المحلة",
-        "code_name": "غزل المحلة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/4LuIEtYxL4j_8SLTlxomO.png"
+        "name": "الزمالك",
+        "code_name": "الزمالك",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/l22L9qjeS-jOBuS_QnBv5.png"
       },
       "team_b": {
-        "name": "المقاولون العرب",
-        "code_name": "المقاولون",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/y4bxDVoxKuvYwFTagcegm.png"
+        "name": "الجيش",
+        "code_name": "الجيش",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/64yLy__ORjqwK6u3IQL9t.png"
       },
       "score": {
-        "team_a": 1,
-        "team_b": 1
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
+        }
+      ],
       "venue": {
-        "name": "استاد غزل المحلة"
-      }
-    },
-    {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-22 20:00:00",
-      "last_updated_at": "2026-12-22 21:56:51",
-      "competition": "الدوري المصري الممتاز",
-      "round": null,
-      "team_a": {
-        "name": "البنك الأهلي",
-        "code_name": "البنك الأهلي",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/JWW7CvCe5hMfY9EyPWGku.png"
-      },
-      "team_b": {
-        "name": "القناة",
-        "code_name": "القناة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lpn0d_GGdMUzrit3mGhRX.png"
-      },
-      "score": {
-        "team_a": 2,
-        "team_b": 2
-      },
-      "tv_audio": [],
-      "tv_channels": [],
-      "venue": {
-        "name": "ستاد هيئة قناة السويس الجديد"
+        "name": "ستاد القاهرة الدولي"
       }
     },
     {
