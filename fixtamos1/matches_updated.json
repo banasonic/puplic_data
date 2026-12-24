@@ -1,10 +1,10 @@
 [
     {
-        "time_status": "مباشر",
+        "time_status": "06:00 م",
         "arabic_channels": [
             {
                 "name": "ON Sport 1",
-                "commentator": "محمد الشاذلي",
+                "commentator": "محمد عفيفي",
                 "logo": ""
             }
         ],
@@ -13,11 +13,11 @@
         "hotbird_13e_channels": []
     },
     {
-        "time_status": "مباشر",
+        "time_status": "06:00 م",
         "arabic_channels": [
             {
                 "name": "ON Sport Max",
-                "commentator": "بلال علام",
+                "commentator": "محمد الغياتي",
                 "logo": ""
             }
         ],
@@ -26,7 +26,7 @@
         "hotbird_13e_channels": []
     },
     {
-        "time_status": "مباشر",
+        "time_status": "06:00 م",
         "arabic_channels": [],
         "amos_channels": [],
         "eutelsat_16e_channels": [],
@@ -39,16 +39,39 @@
         ]
     },
     {
-        "time_status": "08:00 م",
+        "time_status": "مباشر",
         "arabic_channels": [],
         "amos_channels": [],
-        "eutelsat_16e_channels": [],
-        "hotbird_13e_channels": [
+        "eutelsat_16e_channels": [
             {
-                "name": "Arryadia Morocco",
-                "info": "Hotbird 13°E - 10873 V 27500",
+                "name": "Arena 3 Premium Serbia",
+                "info": "Eutelsat 16°E - 10721 H 30000",
                 "logo": ""
             }
-        ]
+        ],
+        "hotbird_13e_channels": []
+    },
+    {
+        "time_status": "مباشر",
+        "arabic_channels": [],
+        "amos_channels": [],
+        "eutelsat_16e_channels": [
+            {
+                "name": "SportKlub 1 Croatia",
+                "info": "Eutelsat 16°E - 11471 H 30000",
+                "logo": ""
+            },
+            {
+                "name": "SportKlub 1 Slovenia",
+                "info": "Eutelsat 16°E - 11471 H 30000",
+                "logo": ""
+            },
+            {
+                "name": "Arena 2 Premium Serbia",
+                "info": "Eutelsat 16°E - 11429 V 28330",
+                "logo": ""
+            }
+        ],
+        "hotbird_13e_channels": []
     }
 ]
