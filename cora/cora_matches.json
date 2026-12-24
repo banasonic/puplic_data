@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-24 11:59:16",
+  "fetched_at_egypt": "2026-12-24 19:10:55",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -32,7 +32,6 @@
       "الدوري الغاني الممتاز",
       "الدوري الفيتنامي",
       "الدوري الليبي الممتاز",
-      "الدوري المصري الدرجة الثانية",
       "الدوري المغربي الممتاز",
       "الدوري الويلزي الممتاز",
       "الرابطة التونسية المحترفة الأولى",
@@ -57,9 +56,9 @@
   "matches_count": 10,
   "matches": [
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-24 17:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
+      "last_updated_at": "2026-12-24 18:58:57",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -73,8 +72,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/Ef9WfeZeEJtMHcjRy98D6.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 0
       },
       "tv_audio": [],
       "tv_channels": [
@@ -90,7 +89,7 @@
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-24 20:00:00",
-      "last_updated_at": "2026-08-07 07:26:37",
+      "last_updated_at": "2026-12-24 18:56:18",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
