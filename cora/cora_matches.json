@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-24 04:53:59",
+  "fetched_at_egypt": "2026-12-24 11:59:16",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -24,10 +24,10 @@
       "الدوري الإيراني الدرجة الأولى",
       "الدوري الإيطالي الدرجة الثانية",
       "الدوري البحريني الممتاز",
-      "الدوري البرتغالي الدرجة الثانية",
       "الدوري البلجيكي",
       "الدوري البنيني",
       "الدوري التايلندي",
+      "الدوري التنزاني الممتاز",
       "الدوري الجابوني",
       "الدوري الغاني الممتاز",
       "الدوري الفيتنامي",
@@ -37,112 +37,122 @@
       "الدوري الويلزي الممتاز",
       "الرابطة التونسية المحترفة الأولى",
       "الرابطة الجزائرية المحترفة الأولى",
-      "السوبر السعودي",
       "دوري أدنوك للمحترفين",
       "دوري أيرلندا الشمالية الدرجة الأولى",
       "دوري أيرلندا الشمالية الممتاز",
       "دوري السوبر الألباني",
-      "دوري السوبر الماليزي",
-      "دوري السوبر اليوناني",
       "دوري المحترفين الإيراني",
-      "دوري جنوب إفريقيا الممتاز",
       "دوري جوّي للنخبة تحت 21",
       "دوري كوستاريكا",
       "دوري نجوم العراق",
       "كأس اليابان",
-      "كأس اليونان",
       "كأس تركيا"
     ]
   },
   "daily_matches_count": {
-    "2026-12-23": 3,
+    "2026-12-24": 3,
     "2026-12-25": 0,
     "2026-12-26": 7
   },
   "matches_count": 10,
   "matches": [
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-23 17:00:00",
-      "last_updated_at": "2026-12-23 19:02:28",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-24 17:00:00",
+      "last_updated_at": "2026-08-07 07:26:37",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "المصري",
-        "code_name": "المصري",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ISuy-eoshHOyLG5mU_Pgn.png"
+        "name": "الاتحاد",
+        "code_name": "الاتحاد",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/pLMXEK0kpdKtg60w3rhBU.png"
       },
       "team_b": {
-        "name": "الجونة",
-        "code_name": "الجونة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/fKhtCS6yK--zfnA9a-bz3.png"
+        "name": "زد",
+        "code_name": "زد",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/Ef9WfeZeEJtMHcjRy98D6.png"
       },
       "score": {
-        "team_a": 5,
-        "team_b": 2
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport Plus",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/2WIigj6BGnenxfPD1-XgA.png"
+        }
+      ],
       "venue": {
-        "name": "ستاد القاهرة الدولي"
+        "name": "استاد الإسكندرية"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-23 20:00:00",
-      "last_updated_at": "2026-12-23 22:00:02",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-24 20:00:00",
+      "last_updated_at": "2026-08-07 07:26:37",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "سموحة",
-        "code_name": "سموحة",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OQ23C2z-h-NuAxg_XzwUb.png"
+        "name": "سيراميكا كليوباترا",
+        "code_name": "سيراميكا",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lNZ8e6VCerzL440JquYBG.png"
       },
       "team_b": {
-        "name": "بيراميدز",
-        "code_name": "بيراميدز",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/JTf73VVwEf8AlNOdmNtN5.png"
+        "name": "الأهلي",
+        "code_name": "الأهلي",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/o0K-aXi0FsiLx9BJ3AgTv.png"
       },
       "score": {
-        "team_a": 0,
-        "team_b": 0
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
+        }
+      ],
       "venue": {
-        "name": "استاد الجيش ببرج العرب"
+        "name": "ستاد هيئة قناة السويس الجديد"
       }
     },
     {
-      "status": "RESULT",
-      "start_date_egypt": "2026-12-23 20:00:00",
-      "last_updated_at": "2026-12-23 22:00:59",
+      "status": "FIXTURE",
+      "start_date_egypt": "2026-12-24 20:00:00",
+      "last_updated_at": "2026-12-10 21:51:05",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
-        "name": "الزمالك",
-        "code_name": "الزمالك",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/l22L9qjeS-jOBuS_QnBv5.png"
+        "name": "السويس بتروجيت",
+        "code_name": "السويس بتروجيت",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/Be2wEQE-GzZ7I1VgyC3l0.png"
       },
       "team_b": {
-        "name": "الجيش",
-        "code_name": "الجيش",
-        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/64yLy__ORjqwK6u3IQL9t.png"
+        "name": "مودرن سبورت",
+        "code_name": "مودرن سبورت",
+        "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/04HM4cw9TEvfPz20QVCyI.png"
       },
       "score": {
-        "team_a": 1,
-        "team_b": 0
+        "team_a": null,
+        "team_b": null
       },
       "tv_audio": [],
-      "tv_channels": [],
+      "tv_channels": [
+        {
+          "name": "On Sport Max",
+          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
+        }
+      ],
       "venue": {
-        "name": "ستاد القاهرة الدولي"
+        "name": "بتروسبورت"
       }
     },
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-26 14:30:00",
-      "last_updated_at": "2026-12-23 15:00:13",
+      "last_updated_at": "2026-12-24 10:21:23",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
