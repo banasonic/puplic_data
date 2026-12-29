@@ -1,5 +1,5 @@
 {
-  "fetched_at_egypt": "2026-12-29 14:59:35",
+  "fetched_at_egypt": "2026-12-29 22:43:38",
   "filter": {
     "description": "تُعرض جميع بطولات المنتخبات وأي بطولات أخرى، أما مباريات الأندية فتظهر فقط من البطولات المحددة في ALLOWED_CLUB_COMPETITIONS",
     "shown_competitions": [
@@ -25,16 +25,13 @@
       "الدوري التنزاني الممتاز",
       "الدوري الجامايكي الممتاز",
       "الدوري العماني عمانتل",
-      "الدوري الكاميروني الممتاز",
       "الدوري الليبي الممتاز",
-      "الدوري المصري الدرجة الثانية",
       "الدوري المغربي الممتاز",
       "الدوري الويلزي الممتاز",
       "الرابطة الجزائرية المحترفة الأولى",
       "دوري أدنوك للمحترفين",
       "دوري أيرلندا الشمالية الدرجة الأولى",
       "دوري أيرلندا الشمالية الممتاز",
-      "دوري الدرجة الأولى السعودي للمحترفين",
       "دوري السوبر الماليزي",
       "دوري المحترفين الإيراني",
       "دوري كوستاريكا",
@@ -51,9 +48,9 @@
   "matches_count": 19,
   "matches": [
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-29 21:30:00",
-      "last_updated_at": "2026-12-28 16:47:04",
+      "last_updated_at": "2026-12-29 22:35:07",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -67,8 +64,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/aHnEa_wImk48agGWeQmpX.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 3
       },
       "tv_audio": [
         {
@@ -123,9 +120,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-29 21:30:00",
-      "last_updated_at": "2026-12-28 16:48:45",
+      "last_updated_at": "2026-12-29 22:31:38",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -139,8 +136,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/WiirpxPm2UOiRN90nCKOM.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 1
       },
       "tv_audio": [
         {
@@ -191,9 +188,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "LIVE",
       "start_date_egypt": "2026-12-29 22:15:00",
-      "last_updated_at": "2026-12-28 16:49:52",
+      "last_updated_at": "2026-12-29 22:16:16",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -207,8 +204,8 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/YaWwRy_S6TKMuwJHBvDbR.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 0
       },
       "tv_audio": [
         {
@@ -263,9 +260,9 @@
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-29 17:00:00",
-      "last_updated_at": "2026-12-24 10:33:52",
+      "last_updated_at": "2026-12-29 18:57:17",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -279,24 +276,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/lNZ8e6VCerzL440JquYBG.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 1
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Max",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد جهاز الرياضة العسكري"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-29 17:00:00",
-      "last_updated_at": "2026-08-07 07:26:38",
+      "last_updated_at": "2026-12-29 18:57:17",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -310,24 +302,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/RWgUN1rq0ynQ0yf4c7Pno.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 1
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد السلام"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-29 20:00:00",
-      "last_updated_at": "2026-12-24 10:33:53",
+      "last_updated_at": "2026-12-29 22:40:07",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -341,24 +328,19 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/ISuy-eoshHOyLG5mU_Pgn.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 0,
+        "team_b": 0
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/RRtYYqosc-2TRVffuNBJ9.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد القاهرة الدولي"
       }
     },
     {
-      "status": "FIXTURE",
+      "status": "RESULT",
       "start_date_egypt": "2026-12-29 20:00:00",
-      "last_updated_at": "2026-12-24 10:33:53",
+      "last_updated_at": "2026-12-29 22:41:19",
       "competition": "الدوري المصري الممتاز",
       "round": null,
       "team_a": {
@@ -372,16 +354,11 @@
         "logo": "https://cdn.sportfeeds.io/sdl/images/team/crest/medium/OQ23C2z-h-NuAxg_XzwUb.png"
       },
       "score": {
-        "team_a": null,
-        "team_b": null
+        "team_a": 1,
+        "team_b": 0
       },
       "tv_audio": [],
-      "tv_channels": [
-        {
-          "name": "On Sport Max",
-          "logo": "https://cdn.sportfeeds.io/tv-schedule/channel/images/exaOr7SDxSp77QLtQ5n1X.png"
-        }
-      ],
+      "tv_channels": [],
       "venue": {
         "name": "ستاد السويس"
       }
@@ -461,7 +438,7 @@
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-30 21:30:00",
-      "last_updated_at": "2026-12-27 23:00:12",
+      "last_updated_at": "2026-12-29 13:58:40",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -597,7 +574,7 @@
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-30 21:30:00",
-      "last_updated_at": "2026-12-27 22:00:13",
+      "last_updated_at": "2026-12-29 14:01:20",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -737,7 +714,7 @@
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-30 22:15:00",
-      "last_updated_at": "2026-12-27 23:00:12",
+      "last_updated_at": "2026-12-29 14:05:01",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
@@ -817,7 +794,7 @@
     {
       "status": "FIXTURE",
       "start_date_egypt": "2026-12-30 22:15:00",
-      "last_updated_at": "2026-12-27 23:00:13",
+      "last_updated_at": "2026-12-29 14:06:17",
       "competition": "الدوري الإنجليزي الممتاز",
       "round": null,
       "team_a": {
